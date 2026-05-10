@@ -6,6 +6,8 @@ This project simulates the role of a Business Analyst at Dataquest, focusing on 
 
 The final deliverable is an interactive Tableau dashboard that combines key performance indicators (KPIs) with a dual-axis visualization to support data-driven decision-making.
 
+Link (https://public.tableau.com/app/profile/steven.tapscott/viz/Course-Engagement/Project1Dashboard?publish=yes)
+
 ---
 
 ##  Tools & Technologies
