@@ -1,4 +1,4 @@
-#  Project 1: Course Participation, Engagement & Completion Dashboard
+#  Course Participation, Engagement & Completion Dashboard
 
 ##  Overview
 
