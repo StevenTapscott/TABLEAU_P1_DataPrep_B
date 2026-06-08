@@ -70,7 +70,7 @@ The following calculated fields were created:
 
 ---
 
-## 📊 Dashboard Features
+## Dashboard Features
 
 ### 1. KPI Section
 
@@ -131,7 +131,7 @@ This dashboard enables stakeholders to:
 
 ---
 
-## 🚀 Conclusion
+## Conclusion
 
 This project demonstrates the end-to-end workflow of transforming raw data into actionable insights using Tableau. It highlights the importance of proper data modeling, calculated metrics, and effective visualization in supporting business intelligence.
 
